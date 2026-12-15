@@ -1,0 +1,2 @@
+# Public checkpoint for the live 14-day, six-variable model.
+MODEL_URL=https://huggingface.co/SIPGLU/hk-weathercast-model/resolve/main/hk_weathercast_multivar_14d.pt

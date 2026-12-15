@@ -1,0 +1,152 @@
+{
+  "horizon_hours": 336,
+  "horizon_days": 14,
+  "target_variables": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "pressure_msl",
+    "wind_speed_10m",
+    "precipitation",
+    "cloud_cover"
+  ],
+  "test": {
+    "samples": 7945,
+    "start": "2026-01-04 00:00:00",
+    "end": "2026-12-14 23:00:00",
+    "per_variable": {
+      "temperature_2m": {
+        "model_mae": 1.9041794538497925,
+        "model_rmse": 2.424550771713257,
+        "persistence_mae": 2.870941162109375,
+        "persistence_rmse": 3.7177770137786865,
+        "seasonal_naive_mae": 2.2316551208496094,
+        "seasonal_naive_rmse": 2.9661083221435547,
+        "improvement_vs_persistence_pct": 33.67403418150412,
+        "improvement_vs_seasonal_naive_pct": 14.674116261976188,
+        "mae_24h": 1.4871935844421387,
+        "mae_7d": 1.7856228351593018,
+        "mae_14d": 1.9041794538497925,
+        "validation_mae": 1.8439351320266724
+      },
+      "relative_humidity_2m": {
+        "model_mae": 8.175616264343262,
+        "model_rmse": 10.727607727050781,
+        "persistence_mae": 13.910719871520996,
+        "persistence_rmse": 17.992692947387695,
+        "seasonal_naive_mae": 10.27299976348877,
+        "seasonal_naive_rmse": 13.844778060913086,
+        "improvement_vs_persistence_pct": 41.22794262372461,
+        "improvement_vs_seasonal_naive_pct": 20.416465953788986,
+        "mae_24h": 7.222124099731445,
+        "mae_7d": 8.037327766418457,
+        "mae_14d": 8.175616264343262,
+        "validation_mae": 9.058697700500488
+      },
+      "pressure_msl": {
+        "model_mae": 2.9700710773468018,
+        "model_rmse": 3.694216012954712,
+        "persistence_mae": 3.6658051013946533,
+        "persistence_rmse": 4.775647163391113,
+        "seasonal_naive_mae": 3.6266205310821533,
+        "seasonal_naive_rmse": 4.7093505859375,
+        "improvement_vs_persistence_pct": 18.97902383798746,
+        "improvement_vs_seasonal_naive_pct": 18.10361597273158,
+        "mae_24h": 1.8417927026748657,
+        "mae_7d": 2.734919309616089,
+        "mae_14d": 2.9700710773468018,
+        "validation_mae": 2.8055591583251953
+      },
+      "wind_speed_10m": {
+        "model_mae": 4.522345066070557,
+        "model_rmse": 5.570677280426025,
+        "persistence_mae": 5.293170928955078,
+        "persistence_rmse": 6.784226894378662,
+        "seasonal_naive_mae": 5.13096809387207,
+        "seasonal_naive_rmse": 6.629610061645508,
+        "improvement_vs_persistence_pct": 14.56264823544419,
+        "improvement_vs_seasonal_naive_pct": 11.861758184160099,
+        "mae_24h": 3.800792932510376,
+        "mae_7d": 4.449823379516602,
+        "mae_14d": 4.522345066070557,
+        "validation_mae": 4.568181037902832
+      },
+      "precipitation": {
+        "model_mae": 0.41305413842201233,
+        "model_rmse": 1.1002750396728516,
+        "persistence_mae": 0.5055787563323975,
+        "persistence_rmse": 1.5399963855743408,
+        "seasonal_naive_mae": 0.5025973320007324,
+        "seasonal_naive_rmse": 1.5404350757598877,
+        "improvement_vs_persistence_pct": 18.300732922716783,
+        "improvement_vs_seasonal_naive_pct": 17.816090113783094,
+        "mae_24h": 0.368182510137558,
+        "mae_7d": 0.3927028179168701,
+        "mae_14d": 0.41305413842201233,
+        "validation_mae": 0.37422505021095276
+      },
+      "cloud_cover": {
+        "model_mae": 31.393985748291016,
+        "model_rmse": 36.15922546386719,
+        "persistence_mae": 36.830116271972656,
+        "persistence_rmse": 49.27156448364258,
+        "seasonal_naive_mae": 36.93234634399414,
+        "seasonal_naive_rmse": 49.37726974487305,
+        "improvement_vs_persistence_pct": 14.760014558570592,
+        "improvement_vs_seasonal_naive_pct": 14.995961924860918,
+        "mae_24h": 28.0598201751709,
+        "mae_7d": 30.437952041625977,
+        "mae_14d": 31.393985748291016,
+        "validation_mae": 32.75385665893555
+      }
+    }
+  },
+  "validation": {
+    "samples": 8353,
+    "per_variable": {
+      "temperature_2m": {
+        "model_mae": 1.8439351320266724,
+        "persistence_mae": 3.034294366836548,
+        "seasonal_naive_mae": 2.3257875442504883
+      },
+      "relative_humidity_2m": {
+        "model_mae": 9.058697700500488,
+        "persistence_mae": 14.958563804626465,
+        "seasonal_naive_mae": 11.409884452819824
+      },
+      "pressure_msl": {
+        "model_mae": 2.8055591583251953,
+        "persistence_mae": 3.750890016555786,
+        "seasonal_naive_mae": 3.6614086627960205
+      },
+      "wind_speed_10m": {
+        "model_mae": 4.568181037902832,
+        "persistence_mae": 5.826092720031738,
+        "seasonal_naive_mae": 5.6767778396606445
+      },
+      "precipitation": {
+        "model_mae": 0.37422505021095276,
+        "persistence_mae": 0.4101257622241974,
+        "seasonal_naive_mae": 0.4069150388240814
+      },
+      "cloud_cover": {
+        "model_mae": 32.75385665893555,
+        "persistence_mae": 35.580299377441406,
+        "seasonal_naive_mae": 35.91082763671875
+      }
+    },
+    "best_epoch": 2
+  },
+  "prediction_interval": {
+    "nominal_coverage": 0.8,
+    "method": "10th and 90th percentiles of validation residuals by variable and horizon",
+    "overall_test_coverage": 0.7956866777548024,
+    "coverage_by_variable": {
+      "temperature_2m": 0.7794273876951662,
+      "relative_humidity_2m": 0.8254232970721328,
+      "pressure_msl": 0.7607008001438461,
+      "wind_speed_10m": 0.8056703077706854,
+      "precipitation": 0.7783680212172975,
+      "cloud_cover": 0.8245302526296863
+    }
+  }
+}
