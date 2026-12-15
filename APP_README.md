@@ -37,19 +37,13 @@ The local model checkpoint is expected at `models/hk_weathercast_multivar_14d.pt
 
 ## Model download for deployment
 
-The submission ZIP must not contain the trained model. Upload:
+The submission ZIP must not contain the trained model. The checkpoint is hosted publicly:
 
 ```text
-models/hk_weathercast_multivar_14d.pt
+https://huggingface.co/SIPGLU/hk-weathercast-model/resolve/main/hk_weathercast_multivar_14d.pt
 ```
 
-to a public location and put the direct URL in `application/model_link.txt`:
-
-```text
-MODEL_URL=https://your-public-link
-```
-
-The app downloads the checkpoint automatically when no local file is available. The model link must remain public.
+`application/model_link.txt` already contains this direct URL. The app downloads the checkpoint automatically when no local file is available. The model link must remain public.
 
 ## Files
 
@@ -58,10 +52,10 @@ The app downloads the checkpoint automatically when no local file is available. 
 - `app_config.py` — variables, units, bounds, and paths
 - `live_data.py` — Open-Meteo live fetch and offline-snapshot loader
 - `artifacts/` — scaler, metrics, interval quantiles, model config, recent snapshot
-- `model_link.txt` — public model URL (replace the placeholder)
+- `model_link.txt` — public model URL
 - `requirements.txt` — Python dependencies
 - `.streamlit/config.toml` — theme
 
 ## Deployment
 
-The app is small enough to run on CPU. Streamlit Community Cloud or a Hugging Face Space can host it. The deployed environment needs outbound network access for live Open-Meteo data. If the live request fails, the app falls back to the bundled snapshot and labels it as an offline snapshot.
+The app is small enough to run on CPU. It is deployed at **https://hk-weathercast.streamlit.app/**. The deployed environment needs outbound network access for live Open-Meteo data. If the live request fails, the app falls back to the bundled snapshot and labels it as an offline snapshot.
