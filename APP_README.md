@@ -53,9 +53,10 @@ https://huggingface.co/SIPGLU/hk-weathercast-model/resolve/main/hk_weathercast_m
 - `live_data.py` — Open-Meteo live fetch and offline-snapshot loader
 - `artifacts/` — scaler, metrics, interval quantiles, model config, recent snapshot
 - `model_link.txt` — public model URL
+- `deployment_link.txt` — public Streamlit URL
 - `requirements.txt` — Python dependencies
 - `.streamlit/config.toml` — theme
 
 ## Deployment
 
-The app is small enough to run on CPU. It is deployed at **https://hk-weathercast.streamlit.app/**. The deployed environment needs outbound network access for live Open-Meteo data. If the live request fails, the app falls back to the bundled snapshot and labels it as an offline snapshot.
+The app is small enough to run on CPU. It is deployed at **https://hk-weathercast.streamlit.app/**. The same URL is stored in `deployment_link.txt`. The deployed environment needs outbound network access for live Open-Meteo data. If the live request fails, the app falls back to the bundled snapshot and labels it as an offline snapshot.
