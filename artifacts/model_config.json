@@ -2,7 +2,7 @@
   "input_dim": 10,
   "hidden_size": 64,
   "num_layers": 2,
-  "horizon": 24,
+  "horizon": 336,
   "num_targets": 6,
   "dropout": 0.2,
   "lookback_hours": 72,

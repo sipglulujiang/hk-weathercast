@@ -9,7 +9,7 @@ import sys
 from config import (
     DROPOUT,
     HIDDEN_SIZE,
-    HORIZON_HOURS,
+    MULTI_HORIZON_HOURS,
     LOOKBACK_HOURS,
     MODEL_FEATURES,
     MULTI_ARTIFACT_DIR,
@@ -43,7 +43,7 @@ def main() -> None:
         "input_dim": len(MODEL_FEATURES),
         "hidden_size": HIDDEN_SIZE,
         "num_layers": NUM_LAYERS,
-        "horizon": HORIZON_HOURS,
+        "horizon": MULTI_HORIZON_HOURS,
         "num_targets": len(TARGET_COLUMNS),
         "dropout": DROPOUT,
         "lookback_hours": LOOKBACK_HOURS,
