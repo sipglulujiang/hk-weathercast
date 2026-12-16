@@ -15,3 +15,7 @@ Run locally with `streamlit run app.py`.
 ## Training pipeline
 
 The `source_code/` folder contains the reproducible data-science pipeline: download, preprocessing, the LSTM definition, training, evaluation, figure generation, and app-artifact preparation. See `source_code/README.md` for the commands. The trained checkpoint is not stored in this repository; the app downloads it from the public Hugging Face link.
+
+## Repository layout note
+
+The repository root is the Streamlit Community Cloud deployment directory, so the application entrypoint and its inference files are at the root. The official course submission ZIP uses the required top-level `source_code/` and `application/` structure; this root directory corresponds to the `application/` folder in that archive.
