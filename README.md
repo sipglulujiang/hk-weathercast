@@ -12,3 +12,6 @@ A live 14-day, six-variable Hong Kong weather forecaster built with Streamlit an
 - The app has a left-hand control panel, forecast-length and variable selectors, 80% bands, an all-variable view, accuracy information, and a future-time picker.
 
 Run locally with `streamlit run app.py`.
+## Training pipeline
+
+The `source_code/` folder contains the reproducible data-science pipeline: download, preprocessing, the LSTM definition, training, evaluation, figure generation, and app-artifact preparation. See `source_code/README.md` for the commands. The trained checkpoint is not stored in this repository; the app downloads it from the public Hugging Face link.
